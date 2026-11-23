@@ -348,12 +348,14 @@
             this.subscriptionsRenewToolStripMenuItem.Name = "subscriptionsRenewToolStripMenuItem";
             this.subscriptionsRenewToolStripMenuItem.Size = new System.Drawing.Size(407, 36);
             this.subscriptionsRenewToolStripMenuItem.Text = "Renew Subscription";
+            this.subscriptionsRenewToolStripMenuItem.Click += new System.EventHandler(this.subscriptionsRenewToolStripMenuItem_Click);
             // 
             // memberAttendanceToolStripMenuItem
             // 
             this.memberAttendanceToolStripMenuItem.Name = "memberAttendanceToolStripMenuItem";
             this.memberAttendanceToolStripMenuItem.Size = new System.Drawing.Size(407, 36);
             this.memberAttendanceToolStripMenuItem.Text = "Member Attendance Details";
+            this.memberAttendanceToolStripMenuItem.Click += new System.EventHandler(this.memberAttendanceToolStripMenuItem_Click);
             // 
             // manageSubscriptionPlansToolStripMenuItem
             // 

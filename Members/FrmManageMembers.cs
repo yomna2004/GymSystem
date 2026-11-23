@@ -77,10 +77,13 @@ namespace GymSystem.Members
                 lblRecordsCount.Text = _dtMembers.DefaultView.Count.ToString();
                 return;
             }
-            else
+            if (FilterColumn != "FullName")
             {
                 _dtMembers.DefaultView.RowFilter = string.Format("[{0}] = {1}", FilterColumn, txtFilterValue.Text);
-
+            }
+            else
+            {
+                _dtMembers.DefaultView.RowFilter = string.Format("[{0}] LIKE '{1}%'", FilterColumn, txtFilterValue.Text);
             }
             lblRecordsCount.Text = _dtMembers.DefaultView.Count.ToString();
         }

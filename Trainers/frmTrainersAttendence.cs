@@ -91,11 +91,10 @@ namespace GymSystem.People
             dgvTrainers.DataSource = _dtTodayAttendanceLogs;
             cbSearchBy.SelectedIndex = 0;
             lblRecordsCount.Text = _dtTodayAttendanceLogs.DefaultView.Count.ToString();
-
+            dgvTrainers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dgvTrainers.AllowUserToAddRows = false;
             if (dgvTrainers.Rows.Count > 0)
             {
-                dgvTrainers.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                 if (dgvTrainers.Columns.Contains("CheckInDate"))
                     dgvTrainers.Columns["CheckInDate"].HeaderText = "Check-In Time";
 

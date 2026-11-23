@@ -131,5 +131,17 @@ namespace GymSystem
             FrmAddMember frm = new FrmAddMember();
             frm.ShowDialog();
         }
+
+        private void subscriptionsRenewToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmRenewSubscription frm = new FrmRenewSubscription();
+            frm.ShowDialog();
+        }
+
+        private void memberAttendanceToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmMemberAttendanceDetails frm = new FrmMemberAttendanceDetails();
+            frm.ShowDialog();
+        }
     }
 }

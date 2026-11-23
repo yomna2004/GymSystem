@@ -42,7 +42,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="clsAttendanceLog.cs" />
+    <Compile Include="clsMembersAttendanceLogData.cs" />
     <Compile Include="clsDataAccessSettings.cs" />
     <Compile Include="clsMembersData.cs" />
     <Compile Include="clsPaymentData.cs" />
