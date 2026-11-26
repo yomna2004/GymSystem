@@ -143,5 +143,20 @@ namespace GymSystem
             FrmMemberAttendanceDetails frm = new FrmMemberAttendanceDetails();
             frm.ShowDialog();
         }
+
+        private void pictureBox7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void guna2Separator2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void guna2PictureBox6_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
